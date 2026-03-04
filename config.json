@@ -1,0 +1,8 @@
+{
+  "video_path": "recording_calibration-CameraModel-IPC_SM53860-CalibrationBoard-a1_80mm_9x6-20260226_183331.mp4",
+  "board_size": [9, 6],
+  "square_size": 80.0,
+  "frame_skip": 30,
+  "min_frames": 15,
+  "max_frames": 50
+}
